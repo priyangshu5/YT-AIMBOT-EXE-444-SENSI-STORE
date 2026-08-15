@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SENSI 444</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="auth-body">
+    <div class="auth-container glass metal-border">
+        <img src="assets/logo.jpg" alt="Logo" class="auth-logo">
+        <h2 class="form-title">ACCESS <span class="red">TERMINAL</span></h2>
+        
+        <div id="login-form">
+            <input type="email" id="email" class="cyber-input" placeholder="Email Address">
+            <input type="password" id="password" class="cyber-input" placeholder="Password">
+            <button id="login-btn" class="btn-cyber full-width">LOGIN</button>
+            <div class="divider">OR</div>
+            <button id="google-login" class="btn-google full-width">Continue with Google</button>
+            <p class="switch-text">No account? <a href="register.html">Register Here</a></p>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/auth.js"></script>
+    <script>
+        document.getElementById('login-btn').addEventListener('click', () => {
+            const email = document.getElementById('email').value;
+            const pass = document.getElementById('password').value;
+            loginUser(email, pass);
+        });
+        document.getElementById('google-login').addEventListener('click', loginWithGoogle);
+    </script>
+</body>
+</html>

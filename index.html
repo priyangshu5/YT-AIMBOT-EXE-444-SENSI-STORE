@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YT AIMBOT EXE! 444 SENSI STORE</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="hud-nav glass">
+        <div class="logo-area">
+            <img src="assets/logo.jpg" alt="Logo" class="brand-logo">
+            <span class="brand-name">SENSI <span class="red">444</span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="products.html">Sensi Packs</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="login.html" id="auth-btn">Login</a></li>
+        </ul>
+        <div class="menu-toggle"><span></span><span></span><span></span></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="cyber-title">DOMINATE THE <span class="red-glow">BATTLEFIELD</span></h1>
+            <p class="subtitle">Premium Free Fire & MAX Sensitivity Packs. Climb to Heroic. One-Time Secure Download.</p>
+            <a href="products.html" class="btn-cyber">Explore Packs <i class="arrow"></i></a>
+        </div>
+    </header>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="feature-card glass metal-border">
+            <h3>Instant Delivery</h3>
+            <p>Automated approval system gets you playing faster.</p>
+        </div>
+        <div class="feature-card glass metal-border">
+            <h3>Secure Payments</h3>
+            <p>Verified QR transactions with proof upload.</p>
+        </div>
+        <div class="feature-card glass metal-border">
+            <h3>Max Compatibility</h3>
+            <p>Optimized for Android, iOS, and Emulators.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 YT AIMBOT EXE! 444 SENSI STORE. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/auth.js"></script>
+    <script>
+        // Mobile menu toggle
+        document.querySelector('.menu-toggle').addEventListener('click', () => {
+            document.querySelector('.nav-links').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

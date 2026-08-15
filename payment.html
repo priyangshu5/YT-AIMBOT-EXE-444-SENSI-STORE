@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - SENSI 444</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="hud-nav glass">
+        <div class="logo-area">
+            <img src="assets/logo.jpg" alt="Logo" class="brand-logo">
+            <span class="brand-name">SENSI <span class="red">444</span></span>
+        </div>
+    </nav>
+
+    <div class="payment-container">
+        <div class="payment-card glass metal-border">
+            <h2 class="form-title">SECURE <span class="red">TRANSMISSION</span></h2>
+            <div id="order-summary" class="order-summary">
+                <!-- Filled by JS -->
+            </div>
+            
+            <div class="qr-section">
+                <p>Scan QR to complete payment</p>
+                <img src="assets/qr.jpg" alt="Payment QR" class="qr-code">
+                <p class="instructions">After payment, upload the screenshot below.</p>
+            </div>
+
+            <input type="file" id="proof-upload" class="cyber-input-file" accept="image/*">
+            <label for="proof-upload" class="btn-cyber full-width">Upload Payment Proof</label>
+            <button id="submit-proof" class="btn-google full-width" style="display:none;">Submit for Verification</button>
+        </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-database-compat.js"></script>
+    <!-- ImageKit SDK -->
+    <script src="https://unpkg.com/imagekit-javascript/dist/imagekit.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/auth.js"></script>
+    <!-- CryptoJS placed right above payment.js as requested -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+    <script src="js/payment.js"></script>
+    <script>
+        initPaymentPage();
+    </script>
+</body>
+</html>
